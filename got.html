@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <style> 
+    .text {
+        background-color: blue;
+    }
+    </style>
+     <div>
+        <p class="paragraph">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione ipsum consectetur ipsam? Aut aspernatur vel sequi perferendis nostrum provident blanditiis dolore, quod reprehenderit officia, numquam quibusdam harum dolorum, fugiat eos!
+        </p>
+     </div>
+
+     <script>
+        
+const paragraph = document.querySelector(".paragraph")
+paragraph.style.background =  "blue"
+
+// creating elements with javascript
+//first of all since we want to add the element inside the body tag. we clled it as const body
+
+const body = document.querySelector("body")
+
+ let p = document.createElement("p")
+ //then p.innertext means that what is that write up that we want to be wriiten which is 'i like programming'
+p.innerText = "I like programming"
+body.appendChild(p)
+
+// adding attributes eg id or class to an element
+//lets say the class name is para
+ p.setAttribute ( "class","para")
+
+ //adding a class
+ //if you check above you will see an internal css style sheet where we called 'text' and styled it/ if you notice there is no html tag bearing a class name 'text'. so you can just use java and call the class name from the css styling and the stylig will effect 
+  p.classList.add("text")
+
+
+
+
+
+     </script>
+</body>
+</html>

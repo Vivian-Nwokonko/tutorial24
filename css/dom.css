@@ -1,0 +1,50 @@
+/* check app.js for line of code */
+/* this line of code is for the button that is used for scrolling to the top of the screen. */
+*{scroll-behavior: smooth;
+
+}
+/* check dom.js for line of code */
+/* stylinb an element which was coded in javascript */
+
+#list {
+    color: blueviolet;
+}
+
+
+/* adding a class */
+.min{
+    background-color: yellow;
+    padding: 20px;
+}
+
+.contain{
+    margin: auto;
+    width: 80%;
+    background-color: pink;
+    color: white;
+    padding: 20px;
+    transition: 1s;
+}
+
+/* check app.js for line of code */
+/* implementing oradding another class name to java script. we want to create a transform effect using javascript */
+/* note that .active is not a class name in your html. its a class name you created on css which you will implement on your javascript code */
+.contain.active{
+    transform: scale(1.1);
+
+}
+/* creating a button that when you click on will take you back to the top of the screen */
+.totop{
+    background-color: grey;
+    padding: 20px;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 20px;
+    right: 50px;
+    color: white;
+    opacity: 0;
+}
+
+.totop.false {
+    opacity: 1;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/sidenav.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- creating of a sidenavbar and a write up beside it -->
+    <div class="sidenav" id="sidenav">
+    <!----tis line of code is suse in closing the x sign after the nav bar has aopened. the code is intertwined to the ava script code below-->
+        <a class="close" onclick="closeNav()">&times;</a>
+        <a href="">Home</a>
+        <a href="">Contact</a>
+        <a href="">About</a>
+        <a href="">Services</a>
+        <a href="">Contact</a>
+    </div>
+
+    <!--this line of code below is used in activating the java script code that it is written below--->
+    <button onclick="openNav()">Open</button>
+
+
+    <div id="main" class="main">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Similique voluptates illum saepe magni alias ratione
+        quis unde eligendi. Illo a enim fugit earum ratione qui ducimus repellendus consequatur ipsum quod? Lorem ipsum
+        dolor sit amet consectetur adipisicing elit. Reiciendis voluptatum in eos illum ab blanditiis! Iste, tempore
+        illo doloribus quibusdam modi fugiat laboriosam, praesentium perspiciatis ducimus eligendi odio quae. Rem?
+    </div>
+
+    <!-- java script code used in controlling the open button -->
+    <script> 
+    const sidenav = document.getElementById ("sidenav")
+    const main = document.getElementById ('main')
+
+    function openNav(){
+        sidenav.style.width = '200px'
+        main.style.marginLeft = '200px'
+    }
+
+// java scrpt code used in controlling the x sign
+    function closeNav(){
+        sidenav.style.width = '0px'
+        main.style.marginLeft = '0px'
+    }
+    </script>
+</body>
+
+</html>
